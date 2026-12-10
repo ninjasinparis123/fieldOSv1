@@ -1,7 +1,7 @@
 {
   "edition": "2026-12-10",
-  "updatedAt": "2026-12-10T07:26:51.184217+00:00",
-  "method": "Automatic RSS-linked briefing; not independent editorial fact-checking. Each entry cites its original publisher.",
+  "updatedAt": "2026-12-10T14:50:39Z",
+  "method": "RSS-linked briefing with selected editorially reviewed articles; review status is indicated per item.",
   "todayCount": 5,
   "items": [
     {
@@ -22,17 +22,17 @@
     {
       "id": "rss-0cf302030d12d3ea",
       "editorialDate": "2026-12-10",
-      "publishedAt": "2026-12-10T07:04:36+00:00",
-      "category": "geopolitics",
-      "categoryLabel": "Geopolitik",
+      "publishedAt": "2026-12-10",
+      "category": "health",
+      "categoryLabel": "Gesundheit",
       "source": "tagesschau",
       "sourceUrl": "https://www.tagesschau.de/inland/organspende-reaktionen-100.html",
-      "title": "Organspende-Beschluss: Zuspruch von Ärzten, Kritik von Patientenschützer",
-      "dek": "tagesschau hat diese Meldung veröffentlicht. Die Fakten und Einzelheiten stehen in der verlinkten Originalquelle.",
-      "summary": "Automatisch zusammengestellter Quellenhinweis von Amber Journal. Thema der Originalmeldung: Organspende-Beschluss: Zuspruch von Ärzten, Kritik von Patientenschützer. Dieser Kurzbeitrag enthält keine unabhängig verifizierten Zusatzbehauptungen. Für Details, unterschiedliche Perspektiven und eventuelle Aktualisierungen bitte den Originalbericht lesen.",
-      "question": "Welche Konsequenzen könnten sich für internationale Zusammenarbeit ergeben?",
-      "kind": "Automatischer Quellenhinweis · nicht redaktionell geprüft",
-      "verified": false
+      "title": "Bundestag beschließt neue Regeln zur Organspende",
+      "dek": "Die Widerspruchslösung soll ab 2030 gelten und stößt auf unterschiedliche Reaktionen.",
+      "summary": "Am Abend des 9. Dezember beschloss der Bundestag eine grundlegende Änderung der Organspenderegelung. Ab 2030 sollen Erwachsene grundsätzlich als mögliche Spender gelten, sofern sie nicht widersprochen haben. Bislang ist eine Zustimmung erforderlich. Vertreter der Ärzteschaft begrüßten die Entscheidung am Donnerstag und betonten die Bedeutung verständlicher Informationen und einfacher Widerspruchsmöglichkeiten. Die Deutsche Stiftung Patientenschutz kritisierte dagegen die Auswirkungen auf die persönliche Selbstbestimmung. Nach Angaben der tagesschau warten rund 8.200 Menschen auf ein Spenderorgan. Einordnung: Die Reform verändert die Ausgangslage für persönliche Entscheidungen, ersetzt aber nicht die medizinischen Voraussetzungen einer Organentnahme. Ob dadurch tatsächlich mehr Transplantationen möglich werden, bleibt abzuwarten.",
+      "question": "Wie sollten Selbstbestimmung, Aufklärung und der Bedarf an Spenderorganen bei der Umsetzung berücksichtigt werden?",
+      "kind": "Redaktionell geprüft · Kurzartikel",
+      "verified": true
     },
     {
       "id": "rss-44b6d17eefbfdd33",
@@ -52,17 +52,17 @@
     {
       "id": "rss-d91dca5c2e6109cb",
       "editorialDate": "2026-12-10",
-      "publishedAt": "2026-12-10T06:15:57+00:00",
-      "category": "crypto",
-      "categoryLabel": "Krypto",
-      "source": "CoinDesk",
-      "sourceUrl": "https://www.coindesk.com/policy/2026/12/10/eu-announces-digital-euro-deal-laying-groundwork-for-future-offline-payments",
-      "title": "EU announces digital Euro deal, laying groundwork for future offline payments",
-      "dek": "CoinDesk hat diese Meldung veröffentlicht. Die Fakten und Einzelheiten stehen in der verlinkten Originalquelle.",
-      "summary": "Automatisch zusammengestellter Quellenhinweis von Amber Journal. Thema der Originalmeldung: EU announces digital Euro deal, laying groundwork for future offline payments. Dieser Kurzbeitrag enthält keine unabhängig verifizierten Zusatzbehauptungen. Für Details, unterschiedliche Perspektiven und eventuelle Aktualisierungen bitte den Originalbericht lesen.",
-      "question": "Welche Fragen zur Sicherheit und Regulierung digitaler Finanzmärkte sind offen?",
-      "kind": "Automatischer Quellenhinweis · nicht redaktionell geprüft",
-      "verified": false
+      "publishedAt": "2026-12-10",
+      "category": "finance",
+      "categoryLabel": "Finanzen",
+      "source": "Rat der Europäischen Union",
+      "sourceUrl": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+      "title": "EU erzielt politische Einigung zum digitalen Euro",
+      "dek": "Rat und Parlament verständigen sich auf einen Rechtsrahmen für digitales Zentralbankgeld und den Schutz von Bargeld.",
+      "summary": "Der Rat der Europäischen Union meldete am frühen Morgen des 10. Dezember eine politische Einigung mit dem Europäischen Parlament über den digitalen Euro. Vorgesehen sind Zahlungen mit und ohne Internetverbindung sowie kostenlose grundlegende Dienste für Verbraucher. Zugleich soll der Zugang zu Bargeld gesichert werden. Für digitale Guthaben sind Obergrenzen vorgesehen, deren konkrete Höhe noch festgelegt werden muss. Die Rechtstexte benötigen weiterhin die formelle Zustimmung beider Institutionen. Über den Zeitpunkt einer möglichen Ausgabe entscheidet die Europäische Zentralbank. Einordnung: Öffentlich bereitgestelltes digitales Geld könnte eine zusätzliche Alternative zu privaten Zahlungsdiensten schaffen. Wie stark es im Alltag genutzt würde, ist bislang offen.",
+      "question": "Welche Eigenschaften wären für die gesellschaftliche Akzeptanz eines digitalen Euro besonders wichtig?",
+      "kind": "Redaktionell geprüft · Kurzartikel",
+      "verified": true
     },
     {
       "id": "rss-eaece3eb70d3431b",
